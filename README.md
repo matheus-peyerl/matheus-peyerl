@@ -82,7 +82,6 @@ Técnico de Testes com mais de 7 anos em testes de software. Construí minha bas
 
 Uma plataforma de jogos fictícia, com **site e app Android**, loja, aluguel e assinatura, criada como **ambiente controlado para treinar QA**: testes manuais, automação web e mobile e testes de API, com a ferramenta de sua preferência. O site e o app usam a mesma API, com Swagger e usuários de teste, e o ambiente sobe localmente com Docker.
 
-> Eu defini a ideia, as regras de negócio e os cenários de treino; a aplicação foi construída com apoio de IA (Claude Code).
 
 <a href="https://github.com/matheus-peyerl/GameBug">
   <img src="https://img.shields.io/badge/Ver_projeto_→-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver projeto">
