@@ -77,10 +77,10 @@ Técnico de Testes com mais de 7 anos em testes de software. Construí minha bas
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger">
   <img src="https://img.shields.io/github/license/matheus-peyerl/GameBug?style=flat-square" alt="Licença">
-  <img src="https://img.shields.io/github/last-commit/matheus-peyerl/GameBug?style=flat-square&label=último%20commit" alt="Último commit">
+  <img src="https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white" alt="Android">
 </p>
 
-Um site de jogos fictício, com loja, aluguel e assinatura, criado como **ambiente controlado para treinar QA**: testes manuais, automação web e testes de API, com a ferramenta de sua preferência. Tem Swagger, usuários de teste e sobe localmente com Docker.
+Uma plataforma de jogos fictícia, com **site e app Android**, loja, aluguel e assinatura, criada como **ambiente controlado para treinar QA**: testes manuais, automação web e mobile e testes de API, com a ferramenta de sua preferência. O site e o app usam a mesma API, com Swagger e usuários de teste, e o ambiente sobe localmente com Docker.
 
 > Eu defini a ideia, as regras de negócio e os cenários de treino; a aplicação foi construída com apoio de IA (Claude Code).
 
